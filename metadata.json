@@ -1,0 +1,6 @@
+{
+  "name": "디자인 전공생 위로 상담실",
+  "description": "과제 밤샘, 크리틱 피드백, 마감 압박에 지친 디자인 계열 학도들을 위한 심리 위로 및 전문 상담 애플리케이션입니다. 공감 만점 디자인 선배 AI 챗봇과의 상담, 마인드 테라피 스트레스 캔버스, 고민 게시판, 백색소음 라디오 등 맞춤 치유 도구를 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
